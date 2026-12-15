@@ -1,0 +1,1 @@
+{"description":"Twinframe — a spot the difference game: six hand-drawn scenes, timed rounds, hints and lives. For the make.fun spot the difference game bounty.","license":"MIT","name":"twinframe-spot-difference","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}

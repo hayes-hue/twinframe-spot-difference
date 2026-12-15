@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twinframe — Spot the Difference</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">◐</span><div><h1>Twinframe</h1><p>Spot the difference</p></div></div>
+  <nav id="levels" aria-label="Levels"></nav>
+  <div class="hud">
+    <div class="stat"><label>Found</label><strong id="found">0/0</strong></div>
+    <div class="stat"><label>Time</label><strong id="time">0:00</strong></div>
+    <div class="stat"><label>Score</label><strong id="score">0</strong></div>
+    <div class="stat"><label>Lives</label><strong id="lives">♥♥♥</strong></div>
+  </div>
+</header>
+<main>
+  <section class="board">
+    <figure><canvas id="left" width="560" height="420"></canvas><figcaption>Original</figcaption></figure>
+    <figure><canvas id="right" width="560" height="420"></canvas><figcaption>Changed</figcaption></figure>
+    <div id="banner" hidden></div>
+  </section>
+  <aside>
+    <h2 id="sceneName">Harbor Morning</h2>
+    <p id="sceneBlurb"></p>
+    <div class="dots" id="dots"></div>
+    <button id="hint">💡 Hint <span id="hintsLeft">(3)</span></button>
+    <button id="restart">↻ Restart level</button>
+    <button id="next" disabled>Next level →</button>
+    <label class="diff">Difficulty
+      <select id="difficulty">
+        <option value="easy">Easy · 5 differences</option>
+        <option value="normal" selected>Normal · 7 differences</option>
+        <option value="hard">Hard · 9 differences</option>
+      </select>
+    </label>
+    <p class="best" id="best"></p>
+    <p class="how">Click a difference on either picture. A wrong click costs a life and 5 seconds. Find them all before your lives run out — faster finishes and unused hints earn bonus points.</p>
+  </aside>
+</main>
+<footer>Twinframe · six hand-drawn scenes · no downloads, works offline</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
