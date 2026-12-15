@@ -15,7 +15,7 @@ h1{margin:0;font-size:30px;letter-spacing:1px}
 main{display:flex;gap:22px;padding:22px 26px;align-items:flex-start;flex-wrap:wrap}
 .board{position:relative;display:flex;gap:16px;flex-wrap:wrap}
 figure{margin:0}
-canvas{width:min(560px,92vw);height:auto;border:6px solid #f2ead8;border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.5);cursor:crosshair;background:#87b5d6}
+canvas{width:min(492px,92vw);height:auto;border:6px solid #f2ead8;border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.5);cursor:crosshair;background:#87b5d6}
 figcaption{text-align:center;color:#b8c4d4;font-style:italic;margin-top:6px}
 aside{width:250px;background:#101722;border:1px solid #2c3e57;border-radius:12px;padding:18px}
 aside h2{margin:0 0 6px;color:#d9a441}
